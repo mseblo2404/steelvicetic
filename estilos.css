@@ -1,0 +1,165 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: david libre;
+}
+body{
+    background-color:#AAA273 ;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header{
+    background-color: #D5D0B3;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+
+}
+header h1{
+    color:#332D0D;
+}
+h2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    
+}
+
+header a{
+    text-decoration: none;
+}
+
+
+nav{
+    display: flex;
+    gap: 20px;
+    text-transform:uppercase;
+}
+nav a{
+    color:#332D0D;
+    padding-left: 5px;
+    padding-right: 5px;
+    transition :all 0.3s ease;
+    text-decoration: none;
+}
+nav a:hover{
+    background-color:#332D0D ;
+    color: #D5D0B3;
+    display: inline-block;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+@media (max-width: 680px){
+    header{
+        flex-direction:column;
+    }
+    nav{
+        flex-direction:column;
+        align-items:center;
+        padding-top: 15px;
+    }
+}
+main {
+    flex: 1;
+    padding: 15px;
+}
+footer{
+    width: 100%;    
+    display: flex;
+    justify-content: space-around;
+    background-color: #D5D0B3;
+    padding: 10px;
+    
+}
+footer div a{
+    text-decoration: none;
+    color:#332D0D;
+}
+
+footer a:hover{
+    background-color:#332D0D ;
+    color: #D5D0B3;
+    display: inline-block;
+    
+}
+.bloque4 {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 20px 0 5px;
+}
+.bloque4 .card {
+    width: 30%;
+    
+    border-radius: 7px;
+    
+    text-align: center;
+}
+
+
+.bloque4 img {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    padding: 5px;
+    border: 5px solid #332D0D;
+    
+}
+.bloque4 {
+    display: flex;
+    gap: 20px;
+}
+.bloque1 h1 {
+    text-align: center;
+    margin: 20px 0 5px;
+}
+.bloque1 .imagen-full {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+.bloque1 .contenido {
+    display: flex;
+    gap: 20px;
+}
+.bloque1 .texto {
+    flex: 1;
+    padding: 25px;
+}
+.contenido .imagenes-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.contenido .imagenes-grid img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    align-items: center;
+}
+
+
+
+.catalogo a{
+    text-decoration: none;
+     transition :all 0.3s ease;
+         background-color:#332D0D ;
+    color: #D5D0B3;
+    display: inline-block;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.bloque6{
+margin: 20px 0 5px;
+}
